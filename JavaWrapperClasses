@@ -1,0 +1,36 @@
+package javawrapperclassdemo;
+
+public class JavaWrapperClassDemo 
+{
+    public static void main(String[] args) 
+    {
+        // TODO code application logic here
+        Integer i = new Integer(10);
+        Integer a = Integer.valueOf(10);
+        Integer b = 10;
+        
+        Byte c = 15;
+        Byte d = Byte.valueOf("15");
+                 
+        Short f = Short.valueOf("123");
+        
+        Float g = 12.3f;
+                
+        Double j = Double.valueOf(123.456);
+        
+        Character k = Character.valueOf('A');
+        
+        Boolean l = Boolean.valueOf("true");
+        
+        Byte bb = 15;
+        Byte e = Byte.valueOf(bb); // boxing of bb and e is reference to bb
+                        
+        Float h = Float.valueOf("123.5"); // h is an object and converts String to float value
+        float x = h.floatValue(); // by calling floatValue(), we're making it a primitive, i.e., unboxing
+        float y = h; // auto-unboxing
+        
+        int m = 10; // m is a primitive
+        Integer n = m; //auto-boxing, primitive is converted into an object
+        int p = n; // auto-unboxing object n is converted into a primitive p          
+    }
+}
